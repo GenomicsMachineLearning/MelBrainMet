@@ -46,8 +46,6 @@ figures, copy it there instead of running step 05:
 cp data/archive/manuscript_cell2location/{cell2location_spots.h5ad,reference_signatures.csv} data/processed/
 ```
 
-The fresh re-run of 2026-11-28 is kept in `data/archive/rerun_05_cell2location_20261128-1830/` for comparison. `data/archive/` is
-not tracked by git (only the checksums are), so deposit it with the data.
 
 ## Environments
 
@@ -82,9 +80,7 @@ python -u scripts/07_tumour_regions.py $RUN_ID 2>&1 | tee logs/$RUN_ID.log
 | 10 | `10_stlearn_lr.py` | stLearn hotspots + cell-type linking (1000 perms × 3 seeds) | `stlearn_hotspots_<sample>.csv`, `stlearn_interactions.csv` |
 | 11 | `11_glia_tumour_interactions.py` | Figure 6, Supplementary Figures 6–7 | `figure6.pdf`, `supp_figure{6,7}.pdf` |
 
-Steps 02–05 and step 06 are independent of each other; 07 needs 01 and 05; 09–11 need 05–08.
-Step 05 needs a GPU (30–95 min) and is skipped for exact reproduction (see *Archived cell2location output*). Step 10 takes about 45 min with 8 threads.
-`scripts/make_report.py <task_id> <run_id>` writes the HTML review report of a run.
+
 
 ## Manuscript panels → scripts
 
@@ -99,9 +95,5 @@ Step 05 needs a GPU (30–95 min) and is skipped for exact reproduction (see *Ar
 | Fig 6A–D | 10 → 11 | `figure6.pdf`; `tables/table_values_<state>.csv` |
 | Supp Figs 6, 7 | 10 → 11 | `supp_figure6.pdf`, `supp_figure7.pdf` |
 
-Spatial panels with no code in the reviewed material: Figs 2D–F, 4B–F, 5E–H (gene and signature maps, violin and dot plots), and
-Supplementary Figs 2 and 5. Figs 3A–B are histology. Panel a of `figure3` (estimated cells per spot) is not in the manuscript figure.
-
-See `VERIFICATION.md` for the checks against the manuscript analysis, the end-to-end re-run and the differences from the manuscript text.
 
 
