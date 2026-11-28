@@ -1,0 +1,15 @@
+# Data and outputs are not versioned (see README: Data)
+data/raw/
+data/external/
+data/processed/
+reports/
+results/
+logs/
+*.h5ad
+*.rds
+*.html
+__pycache__/
+.ipynb_checkpoints/
+data/archive/*
+!data/archive/MD5SUMS.txt
+VERIFICATION.md

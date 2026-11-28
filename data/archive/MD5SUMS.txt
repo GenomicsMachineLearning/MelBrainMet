@@ -1,0 +1,9 @@
+c203f2ff546b1637d14e064ff3eedf23  ./manuscript_cell2location/cell2location_spots.h5ad
+748dd2cc792afe14d6780d3a11bc1630  ./manuscript_cell2location/elbo_history_reference.csv
+32f126409b6af4f748c3e266ac877977  ./manuscript_cell2location/elbo_history_spatial.csv
+8066cd6ffa843427c6a78014f644c4a2  ./manuscript_cell2location/reference_signatures.csv
+69e20a1ab2c59d7131d26d0b3a00d8f6  ./manuscript_cell2location/ref_model/model.pt
+b64a1a15f2ca3c368fbf29762d58ae78  ./manuscript_cell2location/run_summary.json
+81a4e5b98ab51457e708c59c54817e5c  ./manuscript_cell2location/spatial_model/model.pt
+653d79a2598ce4c8cfa863f9565096f4  ./rerun_05_cell2location_20261128-1830/cell2location_spots.h5ad
+bc0b019d81b9c0d4005d58662a73dcf2  ./rerun_05_cell2location_20261128-1830/reference_signatures.csv
